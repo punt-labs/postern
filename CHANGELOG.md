@@ -12,6 +12,11 @@
   `.punt-labs/local/postern/pharo-home`. Nothing moves automatically.
   If you need settings from the old fallback home, copy them manually with
   Pharo stopped.
+- The Ethos handoff runtime bundle now ships katex 0.18.2 instead of 0.16.47
+  (GHSA-238p-pmpm-9mq7), forced through markdownlint-cli2's dependency chain
+  with an npm override. The profile pins the new `handoff-runtime-v2` assets
+  under epoch `postern-handoff-v2`; run `make handoff-runtime` again to install
+  them.
 
 ### Removed
 
